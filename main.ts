@@ -16,7 +16,15 @@ import { join } from "node:path";
 // criteria in order, Loading wins on 3 (sting), 4 (instant) and
 // 5 (relatable), and holds its own on 2 (the progress bar that
 // never finishes is its own sharp turn).
-const WORD = "Loading";
+// Second revision (coordinator audit, APInex second opinion):
+// "Loading" sits in the same cluster as "Buffering" and "Typing",
+// both already in the field, so it reads a bit generic and shares
+// its joke with neighbours. "Screensaver" keeps the same tech
+// metaphor but is colder and unshared: pretty idle decoration,
+// not a person arriving — I looked nice while nothing real ever
+// happened behind me. Same instant landing, sharper sting, no
+// neighbour in the field. Final word: "Screensaver".
+const WORD = "Screensaver";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
